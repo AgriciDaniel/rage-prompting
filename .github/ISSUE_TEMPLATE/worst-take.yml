@@ -1,0 +1,28 @@
+name: Break the translator
+description: Give us a made-up rant and the exact detail the translator dropped.
+title: "[Replay] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use fictional examples. Leave out logs, screenshots, account names, keys and client data."
+  - type: textarea
+    id: rant
+    attributes:
+      label: What did you say?
+      placeholder: "Mute the whole game. Wait, keep voice chat!"
+    validations:
+      required: true
+  - type: textarea
+    id: miss
+    attributes:
+      label: What got lost?
+      description: Summarize the mistake and what should have stayed intact.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: How would you test the correction?
+      placeholder: "Mute, reload and join a call. The game stays silent. My teammate can still yell at me."
+    validations:
+      required: true

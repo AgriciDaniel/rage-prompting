@@ -1,0 +1,18 @@
+name: Replay checks
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tests/check.py
+      - run: python3 tests/distribution.py
+      - run: python3 tests/test_pipeline.py
+        working-directory: brain
+      - run: npm ci --ignore-scripts
+      - run: CHROMIUM_PATH=$(command -v google-chrome) node tests/browser.cjs

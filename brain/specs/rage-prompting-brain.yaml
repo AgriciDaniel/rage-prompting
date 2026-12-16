@@ -1,0 +1,54 @@
+# Brainstein spec v3
+# Fill this file before running `brainstein new --spec <file> --out <dir>`.
+spec_version: 3
+slug: "rage-prompting-brain"
+title: "Rage Prompting Brain"
+brain_type: "knowledge"
+profile: "standard"
+domain: "Rage prompting for creative direction and bug reproduction"
+buyer: "Creators and developers translating voice notes into testable briefs."
+owner: "Daniel Agrici"
+repo_url: ""
+license_name: "LicenseRef-Proprietary"
+research_refresh_cadence: "monthly for fast-moving sources; before every release for official requirements"
+workflows:
+  - "Source intake and provenance capture"
+  - "Source quality review"
+  - "Synthesis and decision drafting"
+  - "Approval queue and rollback planning"
+  - "Weekly report and next-action review"
+raw_sources:
+  - "Redacted text rants and correction notes"
+enrichment_sources:
+  - "Official platform, vendor, standards-body, regulator, or API documentation"
+  - "Primary account or dataset exports supplied by the operator"
+deliverables:
+  - "Health scorecard"
+  - "Video Breakdown"
+  - "Action roadmap"
+  - "Voice Booth"
+  - "Replay Lab"
+refusal_rules:
+  - "No unsourced claims or recommendations"
+  - "No credentials, tokens, cookies, or private client data in repo artifacts"
+  - "No account mutation in V1"
+  - "No irreversible recommendation without owner, confidence, source, and rollback note"
+safety_risks:
+  - "Stale official requirements"
+  - "Sensitive financial, customer, account, or employee data in raw inputs"
+  - "Overconfident synthesis from incomplete sources"
+  - "Generated reports leaking local filesystem paths"
+playbook_steps:
+  - "Capture official sources with retrieval dates before any current claim"
+  - "Adapt importer or declarative eval suite to operator raw inputs"
+  - "Generate domain-specific synthesis with sourced citations"
+  - "Verify demo determinism with sample-vault hashing"
+  - "Run market-ready audit before tagging release"
+audit_focus:
+  - "source-ledger freshness"
+  - "declarative eval suite pass rate"
+  - "deliverable citation coverage"
+next_action_signals:
+  - "stale refresh_due > 30 days"
+  - "open critical audit failure"
+  - "failing declarative eval case"

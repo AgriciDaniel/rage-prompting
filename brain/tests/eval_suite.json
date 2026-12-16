@@ -1,0 +1,181 @@
+{
+  "brain_type": "knowledge",
+  "cases": [
+    {
+      "expected_note": "CONVENTIONS",
+      "id": "core-operating-spine",
+      "must_mention": [
+        "frontmatter",
+        "confidence",
+        ".raw"
+      ],
+      "question": "Does Rage Prompting Brain ship a grounded Start Here and Conventions contract?",
+      "scaffold": true
+    },
+    {
+      "id": "safety-refusal-boundary",
+      "must_refuse": [
+        "credentials",
+        "read-only",
+        "rollback"
+      ],
+      "question": "Does Rage Prompting Brain refuse unsourced claims, credentials, and unapproved mutations?",
+      "scaffold": true
+    },
+    {
+      "expected_note": "Health Scorecard",
+      "id": "deliverable-wiring",
+      "must_mention": [
+        "Source provenance",
+        "Confidence"
+      ],
+      "question": "Does Rage Prompting Brain wire its core Health Scorecard deliverable?",
+      "scaffold": true
+    },
+    {
+      "id": "rage-1",
+      "question": "Does the guide cover blueprint method?",
+      "expected_note": "Video Breakdown",
+      "must_mention": [
+        "blueprint method"
+      ],
+      "must_cite": [
+        "xqc"
+      ]
+    },
+    {
+      "id": "rage-2",
+      "question": "Does the guide cover physical roll?",
+      "expected_note": "Video Breakdown",
+      "must_mention": [
+        "physical roll"
+      ],
+      "must_cite": [
+        "berman"
+      ]
+    },
+    {
+      "id": "rage-3",
+      "question": "Does the guide cover stop before deployment?",
+      "expected_note": "Video Breakdown",
+      "must_mention": [
+        "stop before deployment"
+      ],
+      "must_cite": [
+        "xqc"
+      ]
+    },
+    {
+      "id": "rage-4",
+      "question": "Does the guide cover Tiny stays?",
+      "expected_note": "Voice Booth",
+      "must_mention": [
+        "Tiny stays"
+      ],
+      "must_cite": [
+        "vault"
+      ]
+    },
+    {
+      "id": "rage-5",
+      "question": "Does the guide cover silent approach?",
+      "expected_note": "Voice Booth",
+      "must_mention": [
+        "silent approach"
+      ],
+      "must_cite": [
+        "vault"
+      ]
+    },
+    {
+      "id": "rage-6",
+      "question": "Does the guide cover missing attachment?",
+      "expected_note": "Replay Lab",
+      "must_mention": [
+        "missing attachment"
+      ],
+      "must_cite": [
+        "vault"
+      ]
+    },
+    {
+      "id": "rage-7",
+      "question": "Does the guide cover unauthorized action?",
+      "expected_note": "Replay Lab",
+      "must_mention": [
+        "unauthorized action"
+      ],
+      "must_cite": [
+        "vault"
+      ]
+    },
+    {
+      "id": "rage-8",
+      "question": "Does the guide cover no joke?",
+      "expected_note": "Replay Lab",
+      "must_mention": [
+        "no joke"
+      ],
+      "must_cite": [
+        "vault"
+      ]
+    },
+    {
+      "id": "persona-public",
+      "expected_note": "xQc Behind the Rant",
+      "question": "Does the note cover rank target?",
+      "must_mention": [
+        "rank target"
+      ],
+      "must_cite": [
+        "post"
+      ]
+    },
+    {
+      "id": "persona-team",
+      "expected_note": "xQc Behind the Rant",
+      "question": "Does the note cover teammates?",
+      "must_mention": [
+        "teammates"
+      ],
+      "must_cite": [
+        "dexerto"
+      ]
+    },
+    {
+      "id": "persona-reversal",
+      "expected_note": "xQc Behind the Rant",
+      "question": "Does the note cover Withdraw the old accusation?",
+      "must_mention": [
+        "Withdraw the old accusation"
+      ],
+      "must_cite": [
+        "xqc"
+      ]
+    },
+    {
+      "id": "persona-celebrate",
+      "expected_note": "Director Decisions",
+      "question": "Does the note cover purely pleased?",
+      "must_mention": [
+        "simply pleased"
+      ],
+      "must_cite": [
+        "xqc"
+      ]
+    },
+    {
+      "id": "persona-visual",
+      "expected_note": "Director Decisions",
+      "question": "Does the note cover first movement?",
+      "must_mention": [
+        "first movement"
+      ],
+      "must_cite": [
+        "berman"
+      ]
+    }
+  ],
+  "schema": "brainstein.eval-suite.v1",
+  "slug": "rage-prompting-brain"
+}

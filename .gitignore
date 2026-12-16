@@ -1,0 +1,32 @@
+# Working copies and private evidence
+.raw/
+.obsidian/workspace*.json
+.obsidian/plugins/
+.obsidian/community-plugins.json
+.trash/
+production/
+recordings/
+rage-prompting-vault/
+brain/examples/
+.env*
+*.pem
+*.key
+*.p12
+*.secret
+*.log
+*.zip
+*.wav
+*.mp3
+*.mp4
+!assets/opening.mp4
+# Local builds
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.brainstein-upgrade.json
+.DS_Store

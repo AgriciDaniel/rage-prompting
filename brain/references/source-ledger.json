@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "status": "researched",
+  "domain": "Rage prompting for creative direction and bug reproduction",
+  "refresh_cadence": "monthly for fast-moving sources; before every release for official requirements",
+  "rules": {
+    "researched_requires": [
+      "at least two captured sources for fast-moving or high-stakes domains",
+      "at least one official/primary source for lower-risk domains",
+      "retrieved dates, refresh_due dates, source_type, confidence, and claim coverage",
+      "no placeholder/example URLs"
+    ],
+    "accepted_primary_types": [
+      "official",
+      "primary",
+      "vendor",
+      "regulator",
+      "government",
+      "standards",
+      "standards-body",
+      "authority",
+      "api-docs"
+    ]
+  },
+  "sources": [
+    {
+      "id": "berman",
+      "title": "Matthew Berman | What xQc Gets Right About AI",
+      "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
+      "source_type": "supporting",
+      "retrieved": "2026-12-16",
+      "refresh_due": "2027-01-15",
+      "confidence": "practitioner",
+      "claims": [
+        "At about 14:15 the commentary connects specialist vocabulary with the idea of translating rough speech."
+      ]
+    },
+    {
+      "id": "xqc",
+      "title": "xQc | Most UNHINGED Vibe Coding Moments",
+      "url": "https://www.youtube.com/watch?v=cDvkGrQkSs4",
+      "source_type": "primary",
+      "retrieved": "2026-12-16",
+      "refresh_due": "2027-01-15",
+      "confidence": "practitioner",
+      "claims": [
+        "Around 06:45 a detailed car request includes a blueprint approach that gets withdrawn. At 12:00 small creatures fail the intended fear test.",
+        "At 08:37 the push for speed turns into a pause request. At 09:38 he acknowledges a mistaken judgment."
+      ]
+    },
+    {
+      "id": "vault",
+      "title": "Prompting Master Brain | local checkout 681f23e",
+      "url": "https://github.com/AgriciDaniel/prompting-master-brain/tree/681f23e12d2289fa3c06c16d83228b37ef3566b1/assets/template-brain/wiki/deliverables",
+      "source_type": "primary",
+      "retrieved": "2026-12-16",
+      "refresh_due": "2027-01-15",
+      "confidence": "practitioner",
+      "claims": [
+        "Prompt Pattern Playbooks provides a task brief. Prompt Debugging and Anti-Patterns pairs symptoms with rewrites. Prompt Evaluation Rubric calls for measurable criteria and regressions."
+      ]
+    },
+    {
+      "id": "dexerto",
+      "title": "Dexerto | xQc Answers 20 Questions",
+      "url": "https://www.youtube.com/watch?v=Olv6L7RkxQ8",
+      "source_type": "primary",
+      "confidence": "practitioner",
+      "retrieved": "2026-12-16",
+      "refresh_due": "2027-01-15",
+      "claims": [
+        "At 03:10 he recalls discovery without guides, at 06:00 small goals, and at 08:30 a decision to stay with teammates."
+      ]
+    },
+    {
+      "id": "post",
+      "title": "Washington Post | Interview with Felix Lengyel, March 2018",
+      "url": "https://www.washingtonpost.com/news/early-lead/wp/2018/03/14/i-blame-myself-a-fallen-esports-star-reflects-on-video-gamings-image-problems/",
+      "source_type": "primary",
+      "confidence": "practitioner",
+      "retrieved": "2026-12-16",
+      "refresh_due": "2027-01-15",
+      "claims": [
+        "He linked competitive play to his competitive drive and streaming to freedom and entertaining an audience."
+      ]
+    }
+  ]
+}
