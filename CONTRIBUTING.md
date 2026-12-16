@@ -25,3 +25,5 @@ Edit the [canonical notes](brain/assets/template-brain/wiki/deliverables/), [ski
 ## Privacy
 
 Keep working vaults outside this checkout. Never add raw sources, recordings, transcripts, environment files, credentials or personal logs. Use a clean copy for review. See [Security](SECURITY.md).
+
+Please follow our [code of conduct](CODE_OF_CONDUCT.md). For a software bug, use the bug report template. For a lost detail in a translation, choose **Break the translator**.

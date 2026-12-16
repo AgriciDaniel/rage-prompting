@@ -30,3 +30,21 @@ __pycache__/
 .pytest_cache/
 .brainstein-upgrade.json
 .DS_Store
+# Local credentials and editor state
+*.pfx
+*.jks
+*.age
+*.kdbx
+.netrc
+.npmrc
+.ssh/
+credentials*.json
+*.sqlite*
+*.db
+.vscode/
+.idea/
+*.webm
+*.mov
+*.mkv
+*.srt
+*.vtt
